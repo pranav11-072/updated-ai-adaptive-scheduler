@@ -1,0 +1,7 @@
+{
+  "id": "/", "name": "AI Adaptive Scheduler", "short_name": "AI Scheduler",
+  "description": "AI-powered construction scheduling, delay prediction and adaptive project management.",
+  "start_url": "/", "scope": "/", "display": "standalone", "orientation": "any",
+  "background_color": "#0B1220", "theme_color": "#101B35",
+  "icons": [{"src": "/icons/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
